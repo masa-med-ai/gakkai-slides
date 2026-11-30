@@ -1,12 +1,14 @@
 {
   "name": "gakkai-slides",
-  "description": "医学系学会の口演スライドを「学会スライド 王道デザイン」で Claude Slides のデッキとして作成するプラグイン",
-  "owner": { "name": "Masashi Misawa" },
+  "description": "医学系学会の口演スライドを「学会スライド 王道デザイン」で Claude Slides のデッキまたは PowerPoint として作成するプラグイン",
+  "owner": {
+    "name": "Masashi Misawa"
+  },
   "plugins": [
     {
       "name": "gakkai-slides",
       "source": "./",
-      "description": "医学系学会の口演スライドを「学会スライド 王道デザイン」で Claude Slides のデッキとして作成する"
+      "description": "医学系学会の口演スライドを「学会スライド 王道デザイン」で Claude Slides のデッキまたは PowerPoint（.pptx）として作成する"
     }
   ]
 }
